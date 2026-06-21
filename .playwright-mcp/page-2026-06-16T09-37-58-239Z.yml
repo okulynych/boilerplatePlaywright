@@ -1,0 +1,285 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner "Global Navigation Menu" [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "Open menu" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+          - link "Homepage (g then d)" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img [ref=e16]
+        - generic [ref=e18]:
+          - navigation "Breadcrumbs" [ref=e19]:
+            - list [ref=e20]:
+              - listitem [ref=e21]:
+                - link "okulynych" [ref=e22] [cursor=pointer]:
+                  - /url: /okulynych
+                  - generic [ref=e23]: okulynych
+              - listitem [ref=e24]:
+                - link "Dummy123" [ref=e25] [cursor=pointer]:
+                  - /url: /okulynych/Dummy123
+                  - generic [ref=e26]: Dummy123
+                  - img [ref=e27]
+          - button "Search or jump to…" [ref=e31] [cursor=pointer]:
+            - generic [ref=e32]:
+              - generic:
+                - img
+              - generic [ref=e33]:
+                - generic:
+                  - text: Type
+                  - generic: /
+                  - text: to search
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - generic [ref=e38]:
+              - link "Chat with Copilot" [ref=e40] [cursor=pointer]:
+                - /url: /copilot
+                - img [ref=e41]
+              - button "Open Copilot…" [ref=e45] [cursor=pointer]:
+                - generic:
+                  - img
+            - button "Create new..." [ref=e47] [cursor=pointer]:
+              - generic [ref=e48]:
+                - generic:
+                  - img
+              - generic:
+                - img
+            - generic [ref=e49]:
+              - link "All issues" [ref=e50] [cursor=pointer]:
+                - /url: /issues
+                - img [ref=e51]
+              - link "All pull requests" [ref=e54] [cursor=pointer]:
+                - /url: /pulls
+                - img [ref=e55]
+              - link "All repositories" [ref=e57] [cursor=pointer]:
+                - /url: /repos
+                - img [ref=e58]
+          - link "You have no unread notifications (g then n)" [ref=e60] [cursor=pointer]:
+            - /url: /notifications
+            - img [ref=e61]
+          - button "Open user navigation menu" [ref=e64] [cursor=pointer]:
+            - img "User avatar" [ref=e65]
+      - heading "Repository navigation" [level=2] [ref=e66]
+      - navigation "Repository" [ref=e67]:
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - link "Code" [ref=e70] [cursor=pointer]:
+              - /url: /okulynych/Dummy123
+              - img [ref=e72]
+              - generic [ref=e74]: Code
+          - listitem [ref=e75]:
+            - link "Issues" [ref=e76] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/issues
+              - img [ref=e78]
+              - generic [ref=e81]: Issues
+          - listitem [ref=e82]:
+            - link "Pull requests" [ref=e83] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/pulls
+              - img [ref=e85]
+              - generic [ref=e87]: Pull requests
+          - listitem [ref=e88]:
+            - link "Agents" [ref=e89] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/agents?author=okulynych
+              - img [ref=e91]
+              - generic [ref=e94]: Agents
+          - listitem [ref=e95]:
+            - link "Actions" [ref=e96] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/actions
+              - img [ref=e98]
+              - generic [ref=e100]: Actions
+          - listitem [ref=e101]:
+            - link "Projects" [ref=e102] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/projects
+              - img [ref=e104]
+              - generic [ref=e106]: Projects
+          - listitem [ref=e107]:
+            - link "Security and quality" [ref=e108] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/security
+              - img [ref=e110]
+              - generic [ref=e112]: Security and quality
+          - listitem [ref=e113]:
+            - link "Insights" [ref=e114] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/network/dependencies
+              - img [ref=e116]
+              - generic [ref=e118]: Insights
+          - listitem [ref=e119]:
+            - link "Settings" [ref=e120] [cursor=pointer]:
+              - /url: /okulynych/Dummy123/settings
+              - img [ref=e122]
+              - generic [ref=e124]: Settings
+  - main [ref=e128]:
+    - generic [ref=e134]:
+      - generic [ref=e137]:
+        - heading "Branches" [level=1] [ref=e138]
+        - button "New branch" [ref=e140] [cursor=pointer]:
+          - generic [ref=e142]: New branch
+      - generic [ref=e146]:
+        - navigation [ref=e148]:
+          - tablist [ref=e149]:
+            - tab "Overview" [selected] [ref=e150] [cursor=pointer]
+            - tab "Yours" [ref=e151] [cursor=pointer]
+            - tab "Active" [ref=e152] [cursor=pointer]
+            - tab "Stale" [ref=e153] [cursor=pointer]
+            - tab "All" [ref=e154] [cursor=pointer]
+        - generic [ref=e155]:
+          - generic [ref=e156] [cursor=pointer]: Search
+          - generic [ref=e157]:
+            - img [ref=e159]
+            - textbox "Search" [ref=e161]:
+              - /placeholder: Search branches...
+        - generic [ref=e162]:
+          - generic [ref=e164]:
+            - heading "Default" [level=2] [ref=e165]
+            - table "Default" [ref=e167]:
+              - rowgroup [ref=e168]:
+                - row "Branch Updated Check status Behind Ahead Pull request Action menu" [ref=e169]:
+                  - columnheader "Branch" [ref=e170]
+                  - columnheader "Updated" [ref=e171]
+                  - columnheader "Check status" [ref=e172]
+                  - columnheader "Behind Ahead" [ref=e173]:
+                    - generic [ref=e174]:
+                      - generic [ref=e175]: Behind
+                      - generic [ref=e176]: Ahead
+                  - columnheader "Pull request" [ref=e177]
+                  - columnheader "Action menu" [ref=e178]:
+                    - generic [ref=e179]: Action menu
+              - rowgroup [ref=e180]:
+                - row "main Copy branch name to clipboard okulynych Jun 13, 20263 days ago Delete branch Branch menu" [ref=e181]:
+                  - cell "main Copy branch name to clipboard" [ref=e182]:
+                    - generic [ref=e183]:
+                      - link "main" [ref=e184] [cursor=pointer]:
+                        - /url: /okulynych/Dummy123
+                        - generic "main" [ref=e185]
+                      - button "Copy branch name to clipboard" [ref=e187] [cursor=pointer]:
+                        - img [ref=e188]
+                  - cell "okulynych Jun 13, 20263 days ago" [ref=e191]:
+                    - generic [ref=e193]:
+                      - link "okulynych" [ref=e194] [cursor=pointer]:
+                        - /url: /okulynych
+                        - img "okulynych" [ref=e195]
+                      - generic "Jun 13, 2026, 5:15 PM GMT+2" [ref=e196]: Jun 13, 20263 days ago
+                  - cell [ref=e197]
+                  - cell [ref=e198]
+                  - cell [ref=e201]
+                  - cell "Delete branch Branch menu" [ref=e202]:
+                    - generic [ref=e204]:
+                      - button "Delete branch" [ref=e205] [cursor=pointer]:
+                        - img [ref=e206]
+                      - button "Branch menu" [ref=e208] [cursor=pointer]:
+                        - img [ref=e209]
+          - generic [ref=e212]:
+            - heading "Your branches" [level=2] [ref=e213]
+            - table "Your branches" [ref=e215]:
+              - rowgroup [ref=e216]:
+                - row "Branch Updated Check status Behind Ahead Pull request Action menu" [ref=e217]:
+                  - columnheader "Branch" [ref=e218]
+                  - columnheader "Updated" [ref=e219]
+                  - columnheader "Check status" [ref=e220]
+                  - columnheader "Behind Ahead" [ref=e221]:
+                    - generic [ref=e222]:
+                      - generic [ref=e223]: Behind
+                      - generic [ref=e224]: Ahead
+                  - columnheader "Pull request" [ref=e225]
+                  - columnheader "Action menu" [ref=e226]:
+                    - generic [ref=e227]: Action menu
+              - rowgroup [ref=e228]:
+                - row "testBranch123 Copy branch name to clipboard okulynych Jun 16, 202640 minutes ago Delete branch Branch menu" [ref=e229]:
+                  - cell "testBranch123 Copy branch name to clipboard" [ref=e230]:
+                    - generic [ref=e231]:
+                      - link "testBranch123" [ref=e232] [cursor=pointer]:
+                        - /url: /okulynych/Dummy123/tree/testBranch123
+                        - generic "testBranch123" [ref=e233]
+                      - button "Copy branch name to clipboard" [ref=e235] [cursor=pointer]:
+                        - img [ref=e236]
+                  - cell "okulynych Jun 16, 202640 minutes ago" [ref=e239]:
+                    - generic [ref=e241]:
+                      - link "okulynych" [ref=e242] [cursor=pointer]:
+                        - /url: /okulynych
+                        - img "okulynych" [ref=e243]
+                      - generic "Jun 16, 2026, 10:58 AM GMT+2" [ref=e244]: Jun 16, 202640 minutes ago
+                  - cell [ref=e245]
+                  - cell [ref=e246]
+                  - cell [ref=e249]
+                  - cell "Delete branch Branch menu" [ref=e250]:
+                    - generic [ref=e252]:
+                      - button "Delete branch" [ref=e253] [cursor=pointer]:
+                        - img [ref=e254]
+                      - button "Branch menu" [ref=e256] [cursor=pointer]:
+                        - img [ref=e257]
+          - generic [ref=e260]:
+            - heading "Active branches" [level=2] [ref=e261]
+            - table "Active branches" [ref=e263]:
+              - rowgroup [ref=e264]:
+                - row "Branch Updated Check status Behind Ahead Pull request Action menu" [ref=e265]:
+                  - columnheader "Branch" [ref=e266]
+                  - columnheader "Updated" [ref=e267]
+                  - columnheader "Check status" [ref=e268]
+                  - columnheader "Behind Ahead" [ref=e269]:
+                    - generic [ref=e270]:
+                      - generic [ref=e271]: Behind
+                      - generic [ref=e272]: Ahead
+                  - columnheader "Pull request" [ref=e273]
+                  - columnheader "Action menu" [ref=e274]:
+                    - generic [ref=e275]: Action menu
+              - rowgroup [ref=e276]:
+                - row "testBranch123 Copy branch name to clipboard okulynych Jun 16, 202640 minutes ago Delete branch Branch menu" [ref=e277]:
+                  - cell "testBranch123 Copy branch name to clipboard" [ref=e278]:
+                    - generic [ref=e279]:
+                      - link "testBranch123" [ref=e280] [cursor=pointer]:
+                        - /url: /okulynych/Dummy123/tree/testBranch123
+                        - generic "testBranch123" [ref=e281]
+                      - button "Copy branch name to clipboard" [ref=e283] [cursor=pointer]:
+                        - img [ref=e284]
+                  - cell "okulynych Jun 16, 202640 minutes ago" [ref=e287]:
+                    - generic [ref=e289]:
+                      - link "okulynych" [ref=e290] [cursor=pointer]:
+                        - /url: /okulynych
+                        - img "okulynych" [ref=e291]
+                      - generic "Jun 16, 2026, 10:58 AM GMT+2" [ref=e292]: Jun 16, 202640 minutes ago
+                  - cell [ref=e293]
+                  - cell [ref=e294]
+                  - cell [ref=e297]
+                  - cell "Delete branch Branch menu" [ref=e298]:
+                    - generic [ref=e300]:
+                      - button "Delete branch" [ref=e301] [cursor=pointer]:
+                        - img [ref=e302]
+                      - button "Branch menu" [ref=e304] [cursor=pointer]:
+                        - img [ref=e305]
+  - contentinfo [ref=e307]:
+    - heading "Footer" [level=2] [ref=e308]
+    - generic [ref=e309]:
+      - generic [ref=e310]:
+        - link "GitHub Homepage" [ref=e311] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e312]
+        - generic [ref=e314]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e315]:
+        - heading "Footer navigation" [level=3] [ref=e316]
+        - list "Footer navigation" [ref=e317]:
+          - listitem [ref=e318]:
+            - link "Terms" [ref=e319] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e320]:
+            - link "Privacy" [ref=e321] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e322]:
+            - link "Security" [ref=e323] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e324]:
+            - link "Status" [ref=e325] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e326]:
+            - link "Community" [ref=e327] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e328]:
+            - link "Docs" [ref=e329] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e330]:
+            - link "Contact" [ref=e331] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e332]:
+            - button "Manage cookies" [ref=e334] [cursor=pointer]
+          - listitem [ref=e335]:
+            - button "Do not share my personal information" [ref=e337] [cursor=pointer]

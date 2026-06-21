@@ -1,0 +1,32 @@
+{
+    // "extends": "../tsconfig.base.json",
+    "compilerOptions": {
+        "preserveConstEnums": true,
+        "moduleResolution": "node",
+        "target": "es2020",
+        "lib": [
+            "ES2023",
+            "DOM"
+        ],
+        "module": "esnext",
+        "baseUrl": ".",
+        "paths": {
+            "*": [
+                "*"
+            ]
+        },
+        "types": [
+            "node"
+        ],
+        "ignoreDeprecations": "6.0"
+    },
+    "include": [
+        "**/*.ts",
+        "**/*.tsx",
+        "**/*.d.ts"
+    ],
+    "exclude": [
+        "node_modules",
+        "playwright_report"
+    ]
+}

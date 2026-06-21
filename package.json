@@ -1,0 +1,22 @@
+{
+  "name": "boilerplateplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "mcp": "playwright-mcp"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.1",
+    "playwright-mcp": "^0.0.19",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "dotenv-json": "^1.0.0"
+  }
+}

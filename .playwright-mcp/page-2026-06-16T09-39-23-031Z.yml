@@ -1,0 +1,169 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner "Global Navigation Menu" [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - button "Open menu" [ref=e12] [cursor=pointer]:
+            - img [ref=e13]
+          - link "Homepage (g then d)" [ref=e15] [cursor=pointer]:
+            - /url: /
+            - img [ref=e16]
+        - generic [ref=e18]:
+          - navigation "Breadcrumbs" [ref=e19]:
+            - list [ref=e20]:
+              - listitem [ref=e21]:
+                - link "Dashboard" [ref=e22] [cursor=pointer]:
+                  - /url: https://github.com/
+                  - generic [ref=e23]: Dashboard
+          - button "Search or jump to…" [ref=e26] [cursor=pointer]:
+            - generic [ref=e27]:
+              - generic:
+                - img
+              - generic [ref=e28]:
+                - generic:
+                  - text: Type
+                  - generic: /
+                  - text: to search
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e33]:
+              - link "Chat with Copilot" [ref=e35] [cursor=pointer]:
+                - /url: /copilot
+                - img [ref=e36]
+              - button "Open Copilot…" [ref=e40] [cursor=pointer]:
+                - generic:
+                  - img
+            - button "Create new..." [ref=e42] [cursor=pointer]:
+              - generic [ref=e43]:
+                - generic:
+                  - img
+              - generic:
+                - img
+            - generic [ref=e44]:
+              - link "All issues (g then i)" [ref=e45] [cursor=pointer]:
+                - /url: /issues
+                - img [ref=e46]
+              - link "All pull requests (g then p)" [ref=e49] [cursor=pointer]:
+                - /url: /pulls
+                - img [ref=e50]
+              - link "All repositories" [ref=e52] [cursor=pointer]:
+                - /url: /repos
+                - img [ref=e53]
+          - link "You have no unread notifications (g then n)" [ref=e55] [cursor=pointer]:
+            - /url: /notifications
+            - img [ref=e56]
+          - button "Open user navigation menu" [ref=e59] [cursor=pointer]:
+            - img "User avatar" [ref=e60]
+  - generic [ref=e64]:
+    - complementary "Account" [ref=e65]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - img [ref=e73]
+          - generic [ref=e76]: Loading
+        - paragraph
+    - generic [ref=e80]:
+      - main [ref=e81]:
+        - generic [ref=e83]:
+          - heading "Dashboard" [level=1] [ref=e84]
+          - heading "Home" [level=2] [ref=e86]
+          - generic [ref=e87]:
+            - generic [ref=e91]:
+              - generic [ref=e95]:
+                - status [ref=e96]
+                - textbox "Ask anything or type @ to add context" [ref=e99]
+                - generic [ref=e100]:
+                  - button "Ask" [ref=e103] [cursor=pointer]:
+                    - generic [ref=e104]:
+                      - generic:
+                        - img
+                      - generic [ref=e105]: Ask
+                    - generic:
+                      - img
+                  - generic [ref=e106]:
+                    - button "Select repositories to attach to conversation" [ref=e107] [cursor=pointer]:
+                      - generic [ref=e108]:
+                        - generic:
+                          - img
+                        - generic "All repositories" [ref=e110]
+                      - generic:
+                        - img
+                    - button "Add files, and spaces" [ref=e111] [cursor=pointer]:
+                      - img [ref=e112]
+                  - button "Send now (enter)" [ref=e116] [cursor=pointer]:
+                    - img [ref=e117]
+              - heading "Chat Commands" [level=2] [ref=e119]
+              - list [ref=e121]:
+                - listitem [ref=e122]:
+                  - button "Agent" [ref=e123] [cursor=pointer]:
+                    - img [ref=e124]
+                    - generic [ref=e127]: Agent
+                - listitem [ref=e128]:
+                  - button "Create issue" [ref=e129] [cursor=pointer]:
+                    - img [ref=e130]
+                    - generic [ref=e132]: Create issue
+                - listitem [ref=e133]:
+                  - button "Write code" [ref=e134] [cursor=pointer]:
+                    - img [ref=e137]
+                    - generic [ref=e139]:
+                      - text: Write code
+                      - img [ref=e141]
+                - listitem [ref=e143]:
+                  - button "Git" [ref=e144] [cursor=pointer]:
+                    - img [ref=e147]
+                    - generic [ref=e149]:
+                      - text: Git
+                      - img [ref=e151]
+                - listitem [ref=e153]:
+                  - button "Pull requests" [ref=e154] [cursor=pointer]:
+                    - img [ref=e157]
+                    - generic [ref=e159]:
+                      - text: Pull requests
+                      - img [ref=e161]
+            - generic [ref=e163]:
+              - generic [ref=e164]:
+                - heading "Feed" [level=2] [ref=e165]
+                - group [ref=e168]:
+                  - button "Filter" [ref=e169] [cursor=pointer]:
+                    - img [ref=e170]
+                    - text: Filter
+              - generic [ref=e174]:
+                - img "Loading your activity..." [ref=e176]
+                - paragraph [ref=e177]: One moment please...
+      - contentinfo [ref=e178]:
+        - heading "Footer" [level=2] [ref=e179]
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - link "GitHub Homepage" [ref=e182] [cursor=pointer]:
+              - /url: https://github.com
+              - img [ref=e183]
+            - generic [ref=e185]: © 2026 GitHub, Inc.
+          - navigation "Footer" [ref=e186]:
+            - heading "Footer navigation" [level=3] [ref=e187]
+            - list "Footer navigation" [ref=e188]:
+              - listitem [ref=e189]:
+                - link "Terms" [ref=e190] [cursor=pointer]:
+                  - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+              - listitem [ref=e191]:
+                - link "Privacy" [ref=e192] [cursor=pointer]:
+                  - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+              - listitem [ref=e193]:
+                - link "Security" [ref=e194] [cursor=pointer]:
+                  - /url: https://github.com/security
+              - listitem [ref=e195]:
+                - link "Status" [ref=e196] [cursor=pointer]:
+                  - /url: https://www.githubstatus.com/
+              - listitem [ref=e197]:
+                - link "Community" [ref=e198] [cursor=pointer]:
+                  - /url: https://github.community/
+              - listitem [ref=e199]:
+                - link "Docs" [ref=e200] [cursor=pointer]:
+                  - /url: https://docs.github.com/
+              - listitem [ref=e201]:
+                - link "Contact" [ref=e202] [cursor=pointer]:
+                  - /url: https://support.github.com?tags=dotcom-footer
+              - listitem [ref=e203]:
+                - button "Manage cookies" [ref=e205] [cursor=pointer]
+              - listitem [ref=e206]:
+                - button "Do not share my personal information" [ref=e208] [cursor=pointer]
